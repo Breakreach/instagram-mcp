@@ -1,0 +1,50 @@
+{
+  "name": "@breakreach/instagram-mcp",
+  "version": "0.1.0",
+  "description": "Instagram MCP server: post, schedule Reels and carousels, read comments and reply, pull insights, from Claude, ChatGPT or Cursor.",
+  "keywords": [
+    "instagram mcp",
+    "instagram mcp server",
+    "mcp server",
+    "model context protocol",
+    "instagram api",
+    "post to instagram",
+    "schedule instagram posts",
+    "claude",
+    "chatgpt",
+    "cursor"
+  ],
+  "homepage": "https://github.com/Breakreach/instagram-mcp",
+  "bugs": "https://github.com/Breakreach/instagram-mcp/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Breakreach/instagram-mcp.git"
+  },
+  "license": "MIT",
+  "author": "Breakreach (https://www.breakreach.com)",
+  "type": "module",
+  "bin": {
+    "instagram-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "smoke": "node scripts/smoke.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
