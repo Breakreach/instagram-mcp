@@ -34,6 +34,7 @@
   "publishConfig": {
     "access": "public"
   },
+  "mcpName": "com.breakreach/instagram-mcp",
   "engines": {
     "node": ">=20"
   },

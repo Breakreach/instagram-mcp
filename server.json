@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.breakreach/instagram-mcp",
+  "name": "com.breakreach/instagram-mcp",
   "title": "Instagram MCP Server",
   "description": "Instagram MCP server: post, schedule Reels and carousels, read comments and reply, pull insights, from Claude, ChatGPT or Cursor.",
   "version": "0.1.0",
