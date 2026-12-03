@@ -1,6 +1,6 @@
 {
   "name": "@breakreach/instagram-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Instagram MCP server: post, schedule Reels and carousels, read comments and reply, pull insights, from Claude, ChatGPT or Cursor.",
   "keywords": [
     "instagram mcp",

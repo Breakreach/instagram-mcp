@@ -5,7 +5,7 @@ import type { Config } from "./types.js";
 export const CONFIG: Config = {
   network: "instagram",
   label: "Instagram",
-  version: "0.1.0",
+  version: "0.1.1",
   caps: {
     insights: true,
     comments: true,

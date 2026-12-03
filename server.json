@@ -3,7 +3,7 @@
   "name": "com.breakreach/instagram-mcp",
   "title": "Instagram MCP Server",
   "description": "Instagram MCP server: post and schedule Reels and carousels, reply to comments, read insights.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://github.com/Breakreach/instagram-mcp",
   "repository": {
     "url": "https://github.com/Breakreach/instagram-mcp",
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "@breakreach/instagram-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       },
